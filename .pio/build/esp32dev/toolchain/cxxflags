@@ -1,7 +1,0 @@
--Wno-frame-address
--mlongcalls
--fno-builtin-memcpy
--fno-builtin-memset
--fno-builtin-bzero
-"-specs=C:/Users/ASUS/OneDrive/Documents/PlatformIO/Projects/BLE_MESH_SMART_IRRIGATION/.pio/build/esp32dev/specs/picolibc.specs"
--fno-rtti
